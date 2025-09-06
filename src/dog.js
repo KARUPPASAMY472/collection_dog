@@ -15,11 +15,11 @@ function Apsi() {
   ];
 
   return (
-    <div className="dogimg container">
+    <div className="dogimg">
       {products.map(product => (
         <div className="imgborder" key={product.id} >
           <img src={product.image} alt={product.name}  />
-          <i>{product.name}</i>
+          <h2>{product.name}</h2>
         </div>
       ))}
     </div>
